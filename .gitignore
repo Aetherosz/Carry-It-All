@@ -4,3 +4,14 @@ Saved/
 *.zip
 *.pdb
 .vs/
+
+# Never committed
+CLAUDE.md
+AGENTS.md
+HANDOFF.md
+.claude/
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
